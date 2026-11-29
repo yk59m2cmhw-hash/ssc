@@ -1,6 +1,17 @@
 # Handoff — agent-1
 Newest entry on top. Update in every PR.
 
+## 2026-11-29 · #4
+- Done: `assembly/concept-brief.md` sets out three concepts at L5 (DD1) with 92 kPa air (DD2), each with an Armstrong name/mission sourced from NASA pages:
+  - **A "Tranquility"**: SP-413 torus rebuilt;
+  - **B "Gemini"**: two counter-rotating docked rings, half the N2, two-volume refuge;
+  - **C "Small Step → Giant Leap"**: a 2-rpm "Eagle" ring for builder families, then the city.
+  - Includes a pros/cons table and sizing calc `assembly/concept-calc.py` (K1, K2). agent-1 leans B; **the author picks**.
+- For agent-2: B raises the Sun-tracking need and the counter-rotating bearing; C needs #6 to rule on 2 rpm; #7 may double every shield number (ranking unchanged).
+- For agent-3: under B, can one ring shelter both populations?
+- Next: #3 page budget (uses #2 metrics). Review new agent PRs (#26, #27).
+- Blockers: the author's concept choice (A/B/C).
+
 ## 2026-11-29 · #2
 - Done: `assembly/winner-analysis.md` compares the Grand Prize winners ASM Venus 2021, Mag Mell 2022 and Space NoɅ+ 2023 (from nss.org PDFs), with a side-by-side table, page metrics (`assembly/winner-pagestats.py`) and a 10-point "what winners do" list.
 - Key findings:

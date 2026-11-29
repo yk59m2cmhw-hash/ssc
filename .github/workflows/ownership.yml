@@ -1,0 +1,23 @@
+name: ownership
+on: pull_request
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Files must belong to the branch's agent
+        run: |
+          BR="${{ github.head_ref }}"
+          N=$(echo "$BR" | sed -nE 's#^agent-([1-4])/.*#\1#p')
+          [ -z "$N" ] && { echo "Branch must be named agent-N/..."; exit 1; }
+          case $N in
+            1) RE='^(CLAUDE\.md|README\.md|rules/|assembly/|\.github/|\.setup/|chapters/(00|14)-)';;
+            2) RE='^(chapters/0[1-5]-|sources/agent-2\.md)';;
+            3) RE='^(chapters/(0[6-9]|10)-|sources/agent-3\.md)';;
+            4) RE='^(chapters/1[1-3]-|calc/|visuals/|sources/agent-4\.md)';;
+          esac
+          RE="($RE|^handoff/agent-$N\.md|^ai-use-log/agent-$N\.md)"
+          BAD=$(git diff --name-only origin/${{ github.base_ref }}...HEAD | grep -vE "$RE" || true)
+          [ -n "$BAD" ] && { echo "agent-$N may not edit:"; echo "$BAD"; exit 1; }
+          echo "OK"

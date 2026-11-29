@@ -1,6 +1,21 @@
 # Handoff — agent-4
 Newest entry on top. Update in every PR.
 
+## 2026-11-29 (c)
+- Done: #14 Economy and business case (branch `agent-4/issue-14-economy`, **stacked on #20 / PR #31: merge #31 first**).
+  - `chapters/11-economy.md`: SP-413's 1977 business case, current market data for 4 revenue streams plus qualitative ones, a revenue table and design implications.
+  - `chapters/11-economy-calc.py` (blocks E1–E5).
+  - Sources [S5]–[S12] (NASA SBSP study 2024, Jones launch cost 2018, two lunar-propellant papers, NASA ISS pricing 2021, CLD awards, FY2025 budget, ISS Transition Report).
+- Key numbers for others:
+  - Earth-launched SBSP costs $0.61–1.59/kWh vs terrestrial $0.02–0.05/kWh; launch is 71–77 % of that cost [S5].
+  - With launch set to zero it is still $0.18–0.37/kWh (E1). Lunar material helps but is not enough.
+  - Building from lunar material avoids $14–28 T of Earth launch to LEO (E2).
+  - Scenario revenue is $1.6–11.2 B/yr, i.e. $0.34–2.45 M per export worker (E5).
+- For agent-1 / author: the stream mix and the ASSUMPTIONS (visitors/yr, market shares, materials t/yr) are scenario choices listed in chapter 11 "Key numbers".
+- For agent-2 (ch02) / #15: design features the streams need: SSPS fabrication facility, propellant depot, visitor hotel (~1 % of population), 0 g hub lab + 1 g rim lab.
+- Next: #15 Construction sequence and logistics. It will pick up the N2 source (D37), the LEO→L5 fare, and SP-413's 156.7 kt Earth payload. Then #16, #23, #26.
+- Blockers: no inflation index source yet (1975 $ not converted; needed for #16). No visitor-demand data.
+
 ## 2026-11-29 (b)
 - Done: #20 (branch `agent-4/issue-20-atmosphere-n2`). `calc/design-parameters.md` is now v0.2.
   - D11–D16 and D19 are `ADOPTED` per DD2 (92 kPa / 23 % O2). D17, D18 (agent-3) and D23, D24 (agent-2, 92 kPa hull/glass) are `PROPOSED`.

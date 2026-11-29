@@ -1,3 +1,4 @@
 # AI-use log — agent-1
 One line per PR: date · issue · what the AI did (research / calculation / review) · what the author must write or check.
 2026-11-29 · #1 verify contest rules · AI (Claude, agent-1) read the public NSS contest pages and rewrote rules/RULES.md as a sourced fact table (research only, no entry text); converted the deadline to UTC · Author must open the entry platform by hand after 1 Dec 2026, fill the platform VERIFY items, and check the table against the live pages before relying on it.
+2026-11-29 · #24 design decisions + reviews · AI (Claude, agent-1) reviewed PRs #18, #19 and #22 (re-ran their calc scripts, re-derived spot values) and wrote into CLAUDE.md the decisions the author made (L5 + lunar materials; 92 kPa / 23 % O2; calcs in chapters/) · The author made both design decisions; the author must confirm that the CLAUDE.md wording matches them.

@@ -48,3 +48,15 @@ Notes on how each source was read are in the indented bullets. "Read" means agen
   - CODATA 2018: R = 8.314 462 618 J mol⁻¹ K⁻¹.
   - CIAAW standard atomic weights (molar masses O2 31.998, N2 28.014, CO2 44.009, H2O 18.015 g/mol).
   - Same sources as agent-4 [S2]–[S4], with the same VERIFY status (pages not opened by agent-3).
+- [S19] DeOreo, W. B., Mayer, P., Dziegielewski, B. & Kiefer, J., *Residential End Uses of Water, Version 2*, Water Research Foundation, Denver, CO, 2016 (Executive Report, April 2016; errata issued). Record: https://hero.epa.gov/reference/5915146 (EPA HERO). Accessed 2026-11-29.
+  - VERIFY: not opened. "138 gal per household per day indoors, 2.65 people per household" are from a search summary of the executive report. The per-capita figure in chapter 07 W2 is our own division.
+- [S20] Gaskill, M. L., "NASA Achieves Water Recovery Milestone on International Space Station", NASA, 20 June 2023. https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station. Accessed 2026-11-29.
+  - Read (page text). Total ISS water recovery was "between 93 and 94%" before the Brine Processor Assembly and 98 % with it. Long missions need "close to 98%". Describes the WPA and the BPA process.
+- [S21] Carter, L., Williamson, J., Brown, C. A., Bazley, J., Gazda, D., Schaezler, R. & Thomas, F., "Status of ISS Water Management and Recovery", 48th International Conference on Environmental Systems (ICES), Albuquerque, NM, July 2018. https://ntrs.nasa.gov/citations/20180006341. Accessed 2026-11-29.
+  - Read (text). p.5: UPA design load 9 kg/day for a crew of 6 and its 85 % / 75 % / 70 % recovery history.
+  - VERIFY paper number: the PDF header prints "ICES-088" and "15–19 July 2017, Albuquerque". NTRS dates it 2018-07-15, and the 48th ICES was held in Albuquerque in 2018.
+- [S22] Lasseur, C., Brunet, J., de Weever, H., Dixon, M., Dussap, G., Godia, F., Leys, N., Mergeay, M. & Van Der Straeten, D., "MELiSSA: The European Project of Closed Life Support System", *Gravitational and Space Biology* 23(2), 3–12, August 2010. Copy hosted by UAB: https://webs.uab.cat/melissapilotplant/wp-content/uploads/sites/397/2023/11/Melissa_The_European_project_of_a_closed_life_supp-1.pdf. Accessed 2026-11-29.
+  - Read (text). p.3: five compartments. p.4: waste compartment ~70 % efficiency at pilot scale, >90 % with complementary technologies, higher plants produce potable water.
+  - VERIFY: last page number (12) not checked.
+- [S23] Jones, H. W., "Supercritical Water Oxidation (SCWO) for the Treatment of Spacecraft Waste", 50th International Conference on Environmental Systems (ICES), 2020. https://ntrs.nasa.gov/citations/20205010173. Accessed 2026-11-29.
+  - VERIFY: no PDF on NTRS. Pros and cons (complexity, cost, hazard, corrosion and salt fouling from Cl and S) come from the NTRS abstract as given in a search summary.

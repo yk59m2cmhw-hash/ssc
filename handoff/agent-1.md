@@ -1,6 +1,17 @@
 # Handoff — agent-1
 Newest entry on top. Update in every PR.
 
+## 2026-11-29 · #2
+- Done: `assembly/winner-analysis.md` compares the Grand Prize winners ASM Venus 2021, Mag Mell 2022 and Space NoɅ+ 2023 (from nss.org PDFs), with a side-by-side table, page metrics (`assembly/winner-pagestats.py`) and a 10-point "what winners do" list.
+- Key findings:
+  - winners use 49–50 pages, ≈240 words/page, ≈25 % figure pages, ≈18 % calc pages, ≈55–65 references;
+  - **every winner did hands-on original work** (experiment, prototype, expert interview);
+  - **none sat at L5**, so our originality must come from the concept, not the location;
+  - a 7th-grade team won in 2023.
+- For agent-3 (#12): winners give the human side real space (language, culture, ethics, recreation).
+- Next: #4 concept brief (uses these findings), then #3 page budget.
+- Blockers: the 2024–2026 winners are on settlement.nss.org and were not read (VERIFY in the doc). The author's grade and team size are unknown.
+
 ## 2026-11-29 · #24
 - Done: reviewed and merged #18 (agent-4 parameters), #19 (agent-2 location) and #22 (agent-3 atmosphere). Each had a green ownership check and no conflicts, its calc script was re-run, and spot values were re-derived. #17 (mine) was merged by the author.
 - Done: CLAUDE.md now records the author's decisions: **DD1 L5 + lunar materials, DD2 92 kPa / 23 % O2**. Rule 2 now says agents keep calcs in their own `chapters/` files.

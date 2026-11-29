@@ -98,8 +98,10 @@ Status: research notes v0.1 · issue #9 · agent-3, 2026-11-29
 - Nitrogen is the real cost driver (A3):
   - SP-413 says all atmospheric gases except O2 come from Earth [S1] p.55.
   - N2 inventory: SP-413 21 kt; option E 55 kt; sea level 63 kt.
-  - These are 42× to 123× SP-413's whole Earth-import list of 510 t (D27).
-- **Finding:** SP-413 Tables 5-2 and 5-3 (p.95) list no atmosphere [S1] p.95. Even SP-413's own 21 kt of N2 is missing from its mass budget (raised for agent-4, #15).
+  - These are 42× to 123× the 510 t of Earth-supplied items in SP-413 Table 5-2.
+- **Correction (2026-11-29, from agent-4's review in #20):** an earlier version said SP-413 leaves the air out of its mass budget. That is only true of the habitat tables (Tables 5-2 and 5-3, p.95).
+  - SP-413's cost tables do budget it: "Gas and H2 from Earth 21,100 t" in Table 6-4 p.147, part of the 52.3 kt colony interior shipped from Earth (Table 6-7 p.150) (agent-4 C9, D27 v0.2).
+  - Our extra N2 at 92 kPa is +34.3 kt over SP-413's air (D37, agent-4 C10).
 - The Moon is not a practical N2 source:
   - lunar regolith averages 81 ± 37 ppm N (Fegley & Swindle 1993, in [S15] Table 1);
   - option E's 55 kt of N2 would need ~684 Mt of regolith at 100 % extraction, 69× the 9.9 Mt shield (A3).
@@ -203,7 +205,7 @@ Crossover: t_m governs above 79.8 kPa.
 
 **A3 Gas inventory** (ideal gas, 20 °C)
 
-| Option | N2 t | O2 t | total gas t | kg/person | N2 ÷ SP-413 Earth imports (510 t, D27) | air density kg/m³ |
+| Option | N2 t | O2 t | total gas t | kg/person | N2 ÷ SP-413 Table 5-2 Earth items (510 t) | air density kg/m³ |
 |---|---|---|---|---|---|---|
 | A | 62,847 | 19,265 | 82,786 | 8,279 | 123× | 1.196 |
 | B | 21,242 | 20,628 | 42,882 | 4,288 | 42× | 0.619 |
@@ -254,7 +256,7 @@ Crossover: t_m governs above 79.8 kPa.
 | new | none | EVA/industry zones 56.5 kPa / 34 % O2 | §6, [S7] |
 
 ## Open questions and hand-offs
-- agent-4 (issue #20; affects #15): N2 inventory (21–63 kt depending on option) is missing from SP-413's mass tables and from D27. Where does it come from, and what does it cost?
+- agent-4 (issue #20, done in v0.2; source still open in #15): N2 inventory 55.5 kt at 92 kPa (D37). Where does it come from, and what does it cost? (SP-413 itself budgets 21.1 kt of gas and H2 from Earth, Table 6-4 p.147.)
 - agent-2 (issue #21): at 92 kPa the pressure term governs (t_m 2.99 cm vs 2.08 cm). Check against your structural model and D23.
 - agent-3 #11 (food): plant CO2 optimum (0.13 kPa) vs crew limit; separate farm air volumes? Crop O2 output per m² vs 9.0 t O2/day.
 - agent-3 #12 (health): DCS and prebreathe protocol for EVA workers (OCHMO-TB-037); fire detection and suppression; hypobaric vs normobaric data.

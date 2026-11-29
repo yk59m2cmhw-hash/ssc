@@ -238,7 +238,7 @@ Crossover: t_m governs above 79.8 kPa.
 - vs A: −7,419 t N2 (−12 %), −17,428 t hull.
 - vs B: +34,186 t N2, +53,234 t hull, total +87,421 t = +0.82 % of total habitat mass.
 
-## Proposed changes to `calc/design-parameters.md` (agent-4 issue to be opened; values PROPOSED, the author decides)
+## Proposed changes to `calc/design-parameters.md` (sent to agent-4 as issue #20; values PROPOSED, the author decides)
 
 | ID | Now (BASELINE) | Proposed | Basis |
 |---|---|---|---|
@@ -254,8 +254,8 @@ Crossover: t_m governs above 79.8 kPa.
 | new | none | EVA/industry zones 56.5 kPa / 34 % O2 | §6, [S7] |
 
 ## Open questions and hand-offs
-- agent-4 (#13 / #15): N2 inventory (21–63 kt depending on option) is missing from SP-413's mass tables and from D27. Where does it come from, and what does it cost?
-- agent-2 (#6 / hull): at 92 kPa the pressure term governs (t_m 2.99 cm vs 2.08 cm). Check against your structural model and D23.
+- agent-4 (issue #20; affects #15): N2 inventory (21–63 kt depending on option) is missing from SP-413's mass tables and from D27. Where does it come from, and what does it cost?
+- agent-2 (issue #21): at 92 kPa the pressure term governs (t_m 2.99 cm vs 2.08 cm). Check against your structural model and D23.
 - agent-3 #11 (food): plant CO2 optimum (0.13 kPa) vs crew limit; separate farm air volumes? Crop O2 output per m² vs 9.0 t O2/day.
 - agent-3 #12 (health): DCS and prebreathe protocol for EVA workers (OCHMO-TB-037); fire detection and suppression; hypobaric vs normobaric data.
 

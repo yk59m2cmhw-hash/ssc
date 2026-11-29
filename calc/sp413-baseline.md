@@ -31,7 +31,7 @@ Purpose: give every derived number in `calc/design-parameters.md` a reproducible
 - C1 spin gravity: ω = 2πn/60; a = ω²·r_floor; radius for a target gravity r = a/ω².
 - C2 torus: V = 2π²·R·r²; hull area A = 4π²·R·r; projected (floor) area ≈ 2πR·(2r) (assumes the floor strip is as wide as the tube diameter).
 - C3 per person: quantity / N.
-- C4 atmosphere: ideal gas, ρ = Σ(p_i·M_i)/(R_gas·T); m = ρ·V; O2 fraction x = pO2/p_total.
+- C4 atmosphere: ideal gas, ρ = Σ(p_i·M_i)/(R_gas·T); m = ρ·V; O2 fraction x = pO2/p_total (printed total 50.8 kPa).
 - C5 shield: separate shell at tube radius r_s = r + gap + thickness/2; m = σ_areal·4π²·R·r_s; dose 1 rem = 0.01 Sv [S2].
 - C6 mass budget: sum of Table 5-2 + Table 5-3.
 - C7 power/heat: P_e = 3 kW·N; Q = 66 + 35 + 30 MW; radiator area A = Q/(ε·σT⁴) × 1.5; mass = 2.5 kg/m² × A.
@@ -50,7 +50,7 @@ Purpose: give every derived number in `calc/design-parameters.md` a reproducible
 | C3 projected area per person | 67.8 | m^2/person | Table 3-2 requires 67.0 |
 | C3 enclosed volume per person | 6922 | m^3/person | Table 3-2 requires 1738 |
 | C4 sum of partial pressures (O2+N2+CO2+H2O) | 50.7 | kPa | printed total 50.8 kPa |
-| C4 O2 mole fraction = pO2 / p_total | 44.8 | % | |
+| C4 O2 mole fraction = pO2 / p_total | 44.7 | % | |
 | C4 air density at 20 C | 0.618 | kg/m^3 | |
 | C4 atmosphere mass = rho * V | 4.280e+07 | kg | -2.7 % vs 44 kt |
 | C4 atmosphere mass per person | 4280 | kg/person | |
@@ -79,7 +79,7 @@ Purpose: give every derived number in `calc/design-parameters.md` a reproducible
 - At 1 rpm only the outer part of the tube gets 0.90–1.00 g: radii 805–894 m (C1). The tube spans 765–895 m, so the main floor must lie in the outer ~90 m of the tube. Flag for agent-2 (#6).
 - Mass is dominated by the shield: 93 % of 10.64 Mt (C6). Without the shield the habitat is ~74 t per person. Matters for agent-4 #15 (launch mass) and agent-2 #7 (shield choice).
 - Enclosed volume is 6,922 m³/person, ~4× the 1,738 m³/person SP-413 requires (Table 3-2 p.26). SP-413 itself notes 74 % of the volume is "extra" (p.91). This is the main room for redesign (smaller tube or more people).
-- O2 makes up 44.8 % of the gas (C4). This is a fire-risk question for agent-3 (#9); compare with current NASA standards before adopting.
+- O2 makes up 44.7 % of the gas (C4, pO2 over the printed 50.8 kPa total; v0.1 said 44.8 % because it divided by the sum of partial pressures). Resolved by design decision DD2 (92 kPa / 23 % O2), see `calc/n2-budget.md`.
 
 ## Notes, inconsistencies in SP-413 itself (VERIFY)
 

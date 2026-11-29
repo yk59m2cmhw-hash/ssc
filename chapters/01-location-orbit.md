@@ -1,6 +1,6 @@
 # 01-location-orbit
 
-Status: research notes v1 (issue #5, agent-2). Bullet notes for the author, not final text.
+Status: research notes v1.1 (issue #5, agent-2). Location DECIDED by author 2026-11-29: EML5 with lunar material. Bullet notes for the author, not final text.
 Sources: `[S#]` = `sources/agent-2.md`. Calculations: `[C#]` = section "Calculations" below (agent-2 may not edit `calc/`; agent-4 may mirror them there).
 
 ## Research notes (cited bullets)
@@ -143,34 +143,44 @@ Sources: `[S#]` = `sources/agent-2.md`. Calculations: `[C#]` = section "Calculat
 - Finding: the scores clearly separate cislunar free space from LEO and Mars. The four cislunar sites fall within 2 points of each other, which is inside judgement noise.
 - Finding: the result flips with where the materials come from. If shielding comes from the Moon, cislunar wins. If all mass is launched from Earth, ELEO wins (45 against 43). The location decision is therefore coupled to the construction plan (chapter 12, agent-4).
 
-## Recommendation (for the author to accept or change)
-- **Baseline: a station-kept orbit about Earth-Moon L5. L4 is equivalent; L5 follows SP-413 convention.** Reasons:
+## Decision (author, 2026-11-29)
+- **ADOPTED baseline: a station-kept orbit about Earth-Moon L5, built mainly from lunar material.** L4 is equivalent; L5 follows SP-413 convention. Reasons (from the analysis above):
   1. Near-continuous sunlight: SP-413 rejected near-Earth and near-Moon orbits for their eclipses [S1]. LEO is in shadow 39 % of the time [C5]. This means little energy storage and a steady thermal load (input for chapter 05).
   2. Shielding mass comes from the Moon at ≈ 2.3 km/s, about 1/19–1/22 of the energy per kg of lifting it from Earth [S4][C8]. This answers the ≈ 10 t/m² shielding need of free space [S3 VERIFY].
   3. No LEO debris band [S9]. This matters for a permanent home that cannot dodge debris.
   4. Earth is never occulted, light time is 1.28 s, and the transfer is ~5 d [C2][C6].
   5. There is room for more settlements nearby (O'Neill/SP-413 lineage [S1]), and judges will recognise the reference design.
-- Costs to accept:
+  - With lunar material as the source, the weighted scoring puts L5 first (49 against ELEO's 39) [scoring table].
+- Costs accepted:
   - 3.9 km/s from LEO [C2], or less on a slower ballistic-capture route [S18 VERIFY];
-  - full GCR, so heavy shielding (chapter 04);
+  - full GCR, so heavy shielding (chapter 04, issue #7);
   - some station-keeping (magnitude VERIFY [S15][S16]).
-- **Close alternate: DRO.**
+
+### Rejected alternative: ELEO (equatorial LEO ≤ 500 km)
+- **What ELEO offers (state it fairly in the text):**
+  - natural dose ≤ 20 mSv/yr with little or no dedicated shielding [S3 VERIFY];
+  - claimed settlement mass cut of ≥ 95 % [S3 VERIFY];
+  - hours-long trips from Earth.
+- **Why it is rejected for a permanent settlement built from lunar material:**
+  1. *Debris cannot be avoided.* ≤ 500–600 km is the densest debris band: ~40,000 tracked objects, ~54,000 > 10 cm and > 1.2 million > 1 cm [S9]. Near ~550 km debris is about as numerous as active satellites [S9], and LEO counts are rising sharply [S20 VERIFY].
+     - A hull of ~10⁶ m² cannot manoeuvre around untracked 1–10 cm objects (reference: D10 = 2.1 × 10⁶ m² for the SP-413 torus, agent-4 design-parameters v0.1). Impact flux: VERIFY (ESA MASTER run, open item).
+  2. *Worst access to lunar material.* Moon → ELEO costs ≈ 2.8 km/s, which needs aerobraking heat shields for megatonnes of cargo, or ≈ 5.9 km/s fully propulsive [C9]. Moon → L5 costs ≈ 2.3 km/s [S4]. Once the lunar-material strategy is adopted, ELEO keeps the debris and eclipse penalties.
+  3. *Eclipse cycling.* At 500 km the settlement is in shadow 35.8 of every 94.6 min [C5]: ≈ 15 dark/light cycles per day (1,440 / 94.6). That needs energy storage every orbit plus thermal cycling of hull, radiators and agriculture lighting. L5 is in near-continuous sun [S1].
+  4. *Continuous drag make-up* for a settlement's large area [S4 VERIFY].
+  5. *Launch geometry.* An equatorial site is needed, or a plane change of 0.70 km/s (from 5.2°) to 3.78 km/s (from 28.5°) [C11].
+- Score: ELEO 39 against L5 49 with lunar material. ELEO wins (45 against 43) only if all mass is launched from Earth [scoring table], and the author has rejected that case.
+- Optional mention in chapter 12 (agent-4): a small ELEO test station as a phase-1 step. This is not the settlement site.
+
+### Backup and other rejected sites
+- **Backup: DRO**, if the L5 station-keeping study comes out expensive:
   - 0 m/s station-keeping and the best lunar access (0.83 km/s from LLO) [S2];
-  - flight heritage from Artemis I [S12];
-  - costs: periodic communication blackouts [S2] and seasonal lunar-shadow eclipses [C10].
-  - Pick DRO if the L5 station-keeping study comes out expensive, or if the "Armstrong" storyline wants the settlement circling the Moon. It is still free space, not the lunar surface.
-- **Not recommended:**
+  - Artemis I heritage [S12];
+  - costs: communication blackouts [S2] and seasonal lunar-shadow eclipses [C10].
+- **Rejected:**
   - NRHO: Gateway already occupies this orbit, and its maintenance is tuned for eclipse phasing [S2][S17].
   - SEL1/L2: ~30-day transits and farther from the Moon [S13].
   - Mars orbit: 4.5–5.7 km/s, 25.6-month windows, 43 % sunlight, up to 22 min light time [C4][C6][C7].
-  - LEO 51.6°: radiation and debris.
-- **ELEO counter-argument (the author must answer it in the text):** Globus/Strout show ELEO cuts shielding by ~95 % [S3 VERIFY]. Our reasons against it for a large permanent settlement:
-  - debris [S9];
-  - continuous drag make-up [S4 VERIFY];
-  - an eclipse every ~95 min [C5];
-  - the need for equatorial launch sites [C11];
-  - the worst lunar-material access [C9].
-  - Possible use: as a phase-1 test station in chapter 12.
+  - LEO 51.6°: ≈ 146 mSv/yr natural dose [S10] and debris [S9].
 
 ## Calculations
 All are ideal impulsive two-body or patched-conic estimates: circular, coplanar, no gravity or steering losses, no lunar or solar perturbations. Constants from [S8] (VERIFY values against the live fact sheets): μ_E = 398,600.4 km³/s², R_E = 6,378.1 km, μ_M = 4,902.8 km³/s², R_M = 1,738.1 km, μ_S = 1.32712×10¹¹ km³/s², μ_Mars = 42,828.4 km³/s², R_Mars = 3,396.2 km, a_Moon = 384,400 km, a_E = 149.598×10⁶ km, a_Mars = 227.956×10⁶ km, T_E = 365.256 d, T_Mars = 686.980 d. TSI = 1,360.8 W/m² [S7]. c = 299,792.458 km/s.
@@ -370,7 +380,7 @@ for loc, s in scores.items():
 ## Open items (hand-offs)
 - Chapter 04 (issue #7): take the free-space GCR baseline (≈ 1.8 mSv/d [S6]) and the regolith areal density from [S3]. Read [S3] in full.
 - Chapter 05 (issue #8): use 1,360.8 W/m² [S7], near-continuous at L5. Storage is sized for rare eclipses only (VERIFY eclipse statistics at L5).
-- agent-4 (calc/design-parameters.md, chapter 12): add a location row once the author decides (agent-1 issue #4 concept brief). Use Δv LEO → L5 = 3.9 km/s [C2] and Moon → L5 ≈ 2.3 km/s [S4].
+- agent-4 (calc/design-parameters.md, chapter 12): set D01 = EML5 to ADOPTED (author decision 2026-11-29, issue opened). Use Δv LEO → L5 = 3.9 km/s [C2] and Moon → L5 ≈ 2.3 km/s [S4]; lunar material is the main mass source.
 - New study needed: station-keeping Δv/yr for a large settlement in an orbit about EML5, including solar perturbation.
 - New study needed: debris flux on a 10⁵–10⁶ m² hull in ELEO (ESA MASTER) to firm up the ELEO rejection.
 

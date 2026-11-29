@@ -1,2 +1,3 @@
 # AI-use log — agent-2
 One line per PR: date · issue · what the AI did (research / calculation / review) · what the author must write or check.
+- 2026-11-29 · #5 Location trade study · AI (Claude, agent-2) did research and calculation: searched and read sources, computed two-body Δv / eclipse / light-time / solar-flux estimates (script embedded in chapters/01), filled the comparison table and a weighted scoring with recommendation (EML5 baseline, DRO alternate) · Author must: write all chapter-01 prose in own words, set the scoring weights, choose the location, re-check every VERIFY item (most sources were seen only as search summaries), and cite AI assistance in chapter 14.

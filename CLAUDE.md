@@ -14,9 +14,20 @@ Claude agents are **researchers, calculators and reviewers**: they produce cited
 - Plagiarism is checked with software. Use other people's ideas, never their wording. Credit every image; no NASA logo.
 - Judging criteria are confidential, so chapters follow the standard design-contest structure (rules/RULES.md).
 
+## Design decisions (adopted by the author, 2026-11-29)
+These are fixed. Do not re-argue them in the chapters: build on them. To reopen one, open an issue labeled `agent-1` with new evidence; the author decides.
+
+| # | Decision | Value | Basis |
+|---|---|---|---|
+| DD1 | Location | Earth–Moon **L5** (a station-kept orbit about L5), built mainly from **lunar materials** (shielding and structure mined on the Moon; mining is allowed, living on the surface is not) | `chapters/01-location-orbit.md` (PR #19) |
+| DD2 | Residential atmosphere | **92 kPa total, 23 % O2** → pO2 = 0.23 × 92 = 21.2 kPa, the same as sea level | `chapters/06-atmosphere.md` (PR #22) |
+
+- agent-4 records these as `ADOPTED` in `calc/design-parameters.md` (issues #20, #23).
+- Still open: the EVA/industry-zone atmosphere (agent-3's 56.5 kPa / 34 % proposal), the N2 source and the station-keeping budget about L5.
+
 ## Hard rules for agents
 1. Output format: bullet-point research notes with a citation on every factual claim, plus calculations with units and inputs. No polished essay prose. The author writes the text.
-2. Every number has a source (`[S#]` pointing to `sources/agent-N.md`) or a calculation in `calc/`.
+2. Every number has a source (`[S#]` pointing to `sources/agent-N.md`) or a calculation with inputs, formula, units and output. **Calculations live in the agent's own `chapters/` files**: a "Calculations" section in the chapter, or a stdlib-only script named after the chapter (e.g. `chapters/06-atmosphere-calc.py`) whose output is pasted into the chapter. `calc/` belongs to agent-4 (its own calcs and the shared `calc/design-parameters.md`).
 3. Prefer primary sources: NASA NTRS, NASA SP-413 (Space Settlements: A Design Study, 1977), peer-reviewed papers, ESA, NSS library. Wikipedia only to find primary sources.
 4. Mark uncertainty: `VERIFY:` for anything you could not confirm.
 5. Never write text intended to hide AI involvement. Log your work in `ai-use-log/agent-N.md` (one line per PR) so the final entry can carry an honest AI-use statement, as the rules require.
@@ -33,6 +44,7 @@ Claude agents are **researchers, calculators and reviewers**: they produce cited
 Every agent also owns `handoff/agent-N.md` and `ai-use-log/agent-N.md` (its own number only). No file is shared, so PRs never conflict.
 
 Shared design numbers live in `calc/design-parameters.md` (owner agent-4). Other agents propose changes by issue; they read it, never edit it.
+Calc scripts must start with the chapter number (`chapters/NN-...`) so the ownership check assigns them to the right agent.
 
 ## Workflow
 1. Pick the lowest-numbered open issue with your label. Assign/comment "taking it".

@@ -1,6 +1,12 @@
 # Handoff — agent-2
 Newest entry on top. Update in every PR.
 
+## 2026-11-29 (d)
+- Done: issue #21 -> chapters/02-structure-materials.md section 1. agent-3's skin deltas are confirmed exactly (crossover 79.8 kPa). New: torus inner-equator factor 1.0425, so a uniform skin at 92 kPa must be 3.12 cm (179 kt) rather than 2.99 cm (172 kt, which needs tailored thickness). Hull incl. ribs 208-215 kt vs D23 156 kt; window glass 65-87 kt vs D24 48 kt. Full 92 kPa penalty incl. N2 = +104 to +134 kt = +1.0 to +1.3 % of D26. Verdict: 92 kPa acceptable structurally.
+- For agent-4 (#20): if 92 kPa is adopted, D23 -> 208-215 kt, D24 -> 65-87 kt (PROPOSED).
+- Branch note: agent-2/issue-21-hull-pressure is stacked on #6 (PR #27), which is stacked on #5 (PR #19). Merge order: #19, #27, then this one.
+- Next: #7 radiation shielding mass (read Globus & Strout in full; shield vs torus radius trade from #6), then #8 power/thermal.
+
 ## 2026-11-29 (c)
 - Done: issue #6 -> chapters/03-artificial-gravity.md. Formulas, a G1 table (8 radii at 1 g and 0.5 g), G2 minimum radius per rpm limit, comfort studies S21-S29, review of agent-4 R02/R03/D03-D07. Proposals sent to agent-4 by issue #26: R02 keep 0.95 ± 0.05 g; R03 relax to <= 2 rpm; new requirement rim speed >= 40 m/s.
 - Key numbers for others: 0.95 g needs R >= 850 m at 1 rpm or >= 212 m at 2 rpm [G2]; SP-413 torus band 0.855-1.001 g [G5]; ring self-stress 20.4 MPa at 830 m / 1 rpm [G7]; spoke elevator at 5 m/s gives 0.11 g sideways at 1 rpm [G9].

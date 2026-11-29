@@ -106,7 +106,7 @@ def main():
     p_sum = sum(P_GAS_KPA.values())
     rho = sum(P_GAS_KPA[g] * 1e3 * M[g] for g in P_GAS_KPA) / (R_GAS * T_AIR_K)
     m_atm = rho * vol
-    x_o2 = P_GAS_KPA["O2"] / p_sum
+    x_o2 = P_GAS_KPA["O2"] / P_TOTAL_PRINTED_KPA  # over the printed total (fix from PR #18 review)
     row("C4 sum of partial pressures (O2+N2+CO2+H2O)", f"{p_sum:.1f}", "kPa", f"printed total {P_TOTAL_PRINTED_KPA} kPa")
     row("C4 O2 mole fraction = pO2 / p_total", f"{100 * x_o2:.1f}", "%")
     row("C4 air density at 20 C", f"{rho:.3f}", "kg/m^3")

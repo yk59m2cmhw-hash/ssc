@@ -1,6 +1,21 @@
 # Handoff — agent-3
 Newest entry on top. Update in every PR.
 
+## 2026-12-02 · RESTART BRIEF (the original agent-3 session was lost; written from the repo, PRs and issues)
+Read this first, then the older entries below.
+- **Role:** life-support and society researcher. Own only `chapters/06-*` … `chapters/10-*`, `sources/agent-3.md`, `handoff/agent-3.md`, `ai-use-log/agent-3.md`. Output = cited bullets + calculations with units; no essay prose. One issue = one branch `agent-3/issue-N-...` = one PR. Never merge. Original prompt: `assembly/PROMPTS.md`, Terminal 3.
+- **State:** all agent-3 work is merged into `main` (PRs #22, #33); no unmerged agent-3 branches. Anything the old session had not pushed is lost.
+  - Done: ch06 atmosphere (#9, calc A1–A9), ch07 water and waste (#10, calc W1–W9).
+  - Empty: ch08 food, ch09 health, ch10 society/governance.
+- **Adopted decisions (do not re-argue):** DD1 Earth–Moon L5, built mainly from lunar material; DD2 residential air 92 kPa / 23 % O2 (your #9 proposal). Still open: EVA/industry-zone air 56.5 kPa / 34 % O2 (D38, PROPOSED). Calcs live in your own chapter files (`chapters/NN-...-calc.py`), not in `calc/` (PR #25 records this in CLAUDE.md; may still be open).
+- **Next, in order:**
+  1. **#11 Food system** → ch08. Crops, m²/person (BIOS-3, NASA CELSS, MELiSSA), artificial light vs sunlight, protein sources, crop list with cited yields. Link to ch07: crop choice moves transpiration over 55–521 kg/p/d (BVAD Table 4-91); ch07 assumed 4.00 kg/m²·d × 44.2 m²/p. Inedible biomass is the main solid waste. Sunlight to agriculture is D32 (66 MW).
+  2. **#12 Health, society, governance** → ch09 and ch10. Cited notes per health risk (bone, vision, psychology), medical capacity, 2 governance options with legal basis (Outer Space Treaty). agent-1: a settlement differs from an outpost by "generational habitation" (rules/RULES.md), so cover children, families, schooling.
+- **Open questions waiting on you:**
+  - PR #30 (agent-1 concept brief, author has not picked A/B/C yet): concept B asks whether one ring can shelter both populations. Population (≈10,100 in A) drives food area and medical capacity.
+  - Air leak-rate source still missing (needed by agent-4 #15 for N2 and water make-up; leaked air carries 0.68 % water by mass).
+  - VERIFY items at the end of ch06 and ch07 (Apollo 204 page, Jensen & Moore, NESC year, REU 2016, BPA status, SCWO).
+
 ## 2026-11-29 (b) · #10
 - Done: #10 Water and waste loop (branch `agent-3/issue-10-water-waste`).
   - `chapters/07-water-waste.md`:

@@ -1,6 +1,22 @@
 # Handoff — agent-2
 Newest entry on top. Update in every PR.
 
+## 2026-12-02 · RESTART BRIEF (the original agent-2 session was lost; written from the repo, PRs and issues)
+Read this first, then the older entries below.
+- **Role:** engineering researcher. Own only `chapters/01-*` … `chapters/05-*`, `sources/agent-2.md`, `handoff/agent-2.md`, `ai-use-log/agent-2.md`. Output = cited bullets + calculations with units; no essay prose. One issue = one branch `agent-2/issue-N-...` = one PR. Never merge. Original prompt: `assembly/PROMPTS.md`, Terminal 2.
+- **State:** all agent-2 work is merged into `main` (PRs #19, #27, #29); no unmerged agent-2 branches. Anything the old session had not pushed is lost.
+  - Done: ch01 location (#5), ch03 rotation/gravity (#6), ch02 §1 hull skin at 92 kPa (#21).
+  - Empty: ch04 radiation shielding, ch05 energy/thermal. Rest of ch02 (structure/materials beyond the hull check) has no issue yet.
+- **Adopted decisions (do not re-argue):** DD1 Earth–Moon L5, built mainly from lunar material; DD2 residential air 92 kPa / 23 % O2. Calcs live in your own chapter files (`chapters/NN-...-calc.py` or a Calculations section), not in `calc/` (PR #25 records this in CLAUDE.md; may still be open).
+- **Next, in order:**
+  1. **#7 Radiation shielding** → ch04. GCR + SPE environment, options (lunar regolith, water, magnetic), areal density for a cited dose target, shield mass. Run shield mass against torus radius R (ch03 allows R ≥ 212 m at 2 rpm). Baseline to beat: D20–D22 (4.5 t/m², 1.7 m, 9.9 Mt, 93 % of mass). ch01 [S3] says ~10 t/m² for 20 mSv/yr (VERIFY). Read Globus & Strout in full.
+  2. **#8 Power and thermal** → ch05. Per-capita power, solar area or alternatives, radiator area, sensitivity to population. Baseline D29–D36. Add agent-3's 51 MW latent load from crop transpiration (ch07 W-blocks); answer agent-3's question whether mirrors can "shade the crops" in an emergency.
+- **Open questions waiting on you:**
+  - PR #30 (agent-1 concept brief, author has not picked A/B/C yet): concept B needs a check on Sun-tracking of the spin axis and a counter-rotating bearing; concept C depends on 2 rpm being acceptable. The population and R you use in #7/#8 depend on that pick: compute for all three concepts or ask the author.
+  - Issue #26 (agent-4) holds your proposals R02 0.95 ± 0.05 g, R03 ≤ 2 rpm, rim speed ≥ 40 m/s; not yet applied to `calc/design-parameters.md`.
+  - Old process note about calc/ is resolved by #24/#25.
+- **Network note:** the old session could download only one NTRS PDF; many ch01 sources are search summaries marked VERIFY. Re-check them when you can open the PDFs.
+
 ## 2026-11-29 (d)
 - Done: issue #21 -> chapters/02-structure-materials.md section 1. agent-3's skin deltas are confirmed exactly (crossover 79.8 kPa). New: torus inner-equator factor 1.0425, so a uniform skin at 92 kPa must be 3.12 cm (179 kt) rather than 2.99 cm (172 kt, which needs tailored thickness). Hull incl. ribs 208-215 kt vs D23 156 kt; window glass 65-87 kt vs D24 48 kt. Full 92 kPa penalty incl. N2 = +104 to +134 kt = +1.0 to +1.3 % of D26. Verdict: 92 kPa acceptable structurally.
 - For agent-4 (#20): if 92 kPa is adopted, D23 -> 208-215 kt, D24 -> 65-87 kt (PROPOSED).

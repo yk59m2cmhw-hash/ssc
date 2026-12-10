@@ -1,6 +1,15 @@
 # Handoff — agent-1
 Newest entry on top. Update in every PR.
 
+## 2026-12-10 · #38 (generative design)
+- Done: PR #35's research (project thread, in Russian) re-opened from an agent-1 branch, with the original commit kept.
+  - Re-ran GD1–GD3: matches K1.
+  - Re-ran the SIMP topology demo: 26 s, PNG byte-identical.
+  - Added a review block: dependencies, AI label, routing of its tasks to #39/#8/#41/#42.
+  - Checked the 2021–2023 winners: none has a topology-optimisation or FEA section.
+- Takeaway for everyone: **keep both rings smooth and convex**. Each branching level of a pressurised hull roughly doubles shield mass (GD2). Generative design goes into the spokes, the joint frame, the radiators and the non-rotating spine.
+- #35 closed as superseded by this PR.
+
 ## 2026-12-10 · #37 (DD3)
 - Decision: **the author adopted concept B "Gemini"** (two counter-rotating rings on a non-rotating spine) and wants innovation over the safe option, with precise trade-offs backed by calculation.
 - Done:

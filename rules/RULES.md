@@ -33,6 +33,7 @@ Page keys used in the table:
 | Team sizes | Individual · small group 2–5 students · large group 6–12 students; judged separately | [A] https://nss.org/nss-space-settlement-contest/about-the-contest/ |
 | Team grade rule | Teams are grouped by the grade of the **oldest** member | [A] https://nss.org/nss-space-settlement-contest/about-the-contest/ |
 | Special categories | Artistic Merit, Literary Merit | [A] https://nss.org/nss-space-settlement-contest/about-the-contest/ |
+| **Our entry** | **Grade 10, individual**: judged in "10th grade: individual"; the Grand Prize is open to every category (author, 2026-12-10) | [A] https://nss.org/nss-space-settlement-contest/about-the-contest/ |
 | Entry fee | $15; can be waived in hardship cases; PayPal and/or major credit card | [A] https://nss.org/nss-space-settlement-contest/about-the-contest/ |
 
 ## Topic

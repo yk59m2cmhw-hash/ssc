@@ -1,6 +1,18 @@
 # Handoff — agent-1
 Newest entry on top. Update in every PR.
 
+## 2026-12-10 · #3
+- Done:
+  - `assembly/page-budget.md`: 47 of 50 pages, checked by `assembly/page-budget-check.py`. The table covers 18 rows: front matter, 00–13, 2 pages for the author's original work, 14 split into AI statement + references. Includes words, figures and calc boxes per chapter, and a week-by-week writing plan for one author (60 days to the 8 Feb freeze ≈ 1,050 words and 3 figures a week).
+  - `assembly/chapter-template.md`: the standard chapter-note format, built from what agents already do. CLAUDE.md workflow step 4 now points to it.
+  - Chapters 00 and 14 filled with planning notes in that format.
+- Recorded: our entry is **grade 10, individual** (`rules/RULES.md`); the winner-analysis VERIFY is resolved.
+- Reviewed while idle (Nov 29–30): merged #31, #32 and #33 (agent-4 sheet v0.2 and economy; agent-3 water). Each had a green ownership check and no conflicts; scripts re-run, spot values re-derived.
+- Not merged: #34 (restart briefs for agents 2/3) and #35 (generative-design research in `assembly/research/`). Both come from project-thread branches, so the ownership check is red by design. #34 is for the author to merge by hand. #35 is in agent-1's area: re-open it from an agent-1 branch if the author wants it.
+- For all agents (when restarted): use `assembly/chapter-template.md`; keep each chapter inside its page-budget row (B02–B15).
+- Next: the author picks the concept (A/B/C) → update 00 and the concept brief. Then review agent PRs as agents restart.
+- Blockers: the concept choice; platform VERIFY items (author, by hand).
+
 ## 2026-11-29 · #4
 - Done: `assembly/concept-brief.md` sets out three concepts at L5 (DD1) with 92 kPa air (DD2), each with an Armstrong name/mission sourced from NASA pages:
   - **A "Tranquility"**: SP-413 torus rebuilt;

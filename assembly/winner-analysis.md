@@ -14,7 +14,7 @@ Status: research notes v1, 2026-11-29. AI-generated analysis (Claude, agent-1), 
 Why these three:
 - They are the three most recent Grand Prize PDFs hosted directly on nss.org [W0].
 - 2024 *Project Nova 2*, 2025 *Zenith Station* and 2026 *Project Saoirse* are listed on [W0], but their links redirect to settlement.nss.org, which could not be fetched in this session. Add them in a follow-up (see VERIFY).
-- **Grade band:** the Grand Prize is awarded "regardless of category" (`rules/RULES.md`), so all three are in scope whatever our grade. Our author's grade and team size are not yet recorded (VERIFY).
+- **Grade band:** the Grand Prize is awarded "regardless of category" (`rules/RULES.md`), so all three are in scope whatever our grade. Our entry is grade 10, individual (`rules/RULES.md`).
 
 ## Side-by-side
 
@@ -74,4 +74,4 @@ Extras (not in every winner):
 - VERIFY: read the 2024–2026 Grand Prize entries (*Project Nova 2*, *Zenith Station*, *Project Saoirse*) once settlement.nss.org can be fetched. They are more recent, and the 2025–2026 ones fall under the AI-disclosure rule.
 - VERIFY: team sizes and grade categories of all three winners, from the results pages (settlement.nss.org). [W1]'s grade and team size were not found in the PDF.
 - VERIFY: reference counts are pattern-matched (±5). "5th year" (Ireland) ≈ US grade 11 is an assumption.
-- VERIFY: our author's grade and team size (needed to record our category).
+- Resolved 2026-12-10: our author is grade 10, individual (`rules/RULES.md`).

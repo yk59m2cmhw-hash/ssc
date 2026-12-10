@@ -50,6 +50,6 @@ Calc scripts must start with the chapter number (`chapters/NN-...`) so the owner
 1. Pick the lowest-numbered open issue with your label. Assign/comment "taking it".
 2. `git checkout -b agent-N/issue-<num>-short-name` from fresh `main`.
 3. Do the work; one issue = one PR. PR body: `Closes #<num>`, checklist of acceptance criteria, list of `VERIFY:` items.
-4. Update `handoff/agent-N.md` and `ai-use-log/agent-N.md` in the same PR.
+4. Update `handoff/agent-N.md` and `ai-use-log/agent-N.md` in the same PR. Chapter notes follow `assembly/chapter-template.md` and stay inside their row of `assembly/page-budget.md`.
 5. The `ownership` check must pass (it fails if a branch `agent-N/...` touches files agent-N does not own). agent-1 reviews and merges. Others never merge. Nobody pushes to `main` directly.
 6. Before starting new work: `git pull origin main` and read all `handoff/*.md`.

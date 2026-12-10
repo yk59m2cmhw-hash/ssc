@@ -21,9 +21,11 @@ These are fixed. Do not re-argue them in the chapters: build on them. To reopen 
 |---|---|---|---|
 | DD1 | Location | Earth–Moon **L5** (a station-kept orbit about L5), built mainly from **lunar materials** (shielding and structure mined on the Moon; mining is allowed, living on the surface is not) | `chapters/01-location-orbit.md` (PR #19) |
 | DD2 | Residential atmosphere | **92 kPa total, 23 % O2** → pO2 = 0.23 × 92 = 21.2 kPa, the same as sea level | `chapters/06-atmosphere.md` (PR #22) |
+| DD3 | Concept (2026-12-10) | **B "Gemini"**: two **counter-rotating** tori, R = 830 m, r = 32.5 m, 1 rpm, 2 × ≈5,060 people, on a shared **non-rotating spine** (docks, industry, radiators). Smooth convex rings; generative design for spokes, joint frame and spine | `assembly/concept-brief.md` K1/K2 (PR #30), #37 |
 
 - agent-4 records these as `ADOPTED` in `calc/design-parameters.md` (issues #20, #23).
 - Still open: the EVA/industry-zone atmosphere (agent-3's 56.5 kPa / 34 % proposal), the N2 source and the station-keeping budget about L5.
+- Research programme for DD3 (the author wants innovation with precise trade-offs): ring–spine joint #39, attitude dynamics #40, refuge and two-ring society #41, sheet v0.3 and phasing #42, generative design #38, shield #7, thermal #8.
 
 ## Hard rules for agents
 1. Output format: bullet-point research notes with a citation on every factual claim, plus calculations with units and inputs. No polished essay prose. The author writes the text.

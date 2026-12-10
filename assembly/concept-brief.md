@@ -1,6 +1,8 @@
 # Concept brief: three free-space concepts with an Armstrong angle (agent-1, issue #4)
 
-Status: research notes v1, 2026-11-29. AI-generated options (Claude, agent-1), not final text. **The author picks one** and writes the concept in their own words.
+Status: research notes v1.1, 2026-12-10. AI-generated options (Claude, agent-1), not final text.
+
+**Decision: the author adopted concept B "Gemini" on 2026-12-10 (DD3 in CLAUDE.md, issue #37).** The author wants innovation rather than the safe option, with every trade-off worked out precisely. A and C stay below as the rejected alternatives the text can mention ("explain why you made the choices", `rules/RULES.md`).
 
 ## Fixed inputs (not re-argued here)
 - Rules:
@@ -87,10 +89,23 @@ The Armstrong angle stays a **story and mission**. All three concepts live in fr
 | Armstrong story | Landing site name only | **Strong:** first docking plus control after a thruster emergency [N2] | **Strong:** the famous quote as the build plan [N1] |
 | Hands-on hook | Weak (audit only) | **Easy:** counter-spin model | Easy: turntable Coriolis test |
 
-**agent-1's lean (the author decides): B "Gemini".**
+**agent-1's lean was B "Gemini"; the author adopted it (DD3).**
 - It is the only option that is original at L5, halves the N2 bill, gives two-volume redundancy, keeps 1 rpm, and lets families move in at about half the shield mass.
 - It also has the clearest home experiment.
 - Its open risks (the rotating joint, the Sun-tracking need, 2× refuge capacity) go to agent-2 and agent-3 as issues once the author picks.
+
+## Research programme for B (DD3)
+Every innovation claim below must survive a calculation before it goes into the text.
+
+| Question | Why it matters | Issue | Owner |
+|---|---|---|---|
+| Ring–spine joint: bearing, rotating seal at 92 kPa, failure modes | The one new piece of hardware B depends on | #39 | agent-2 |
+| Does the axis track the Sun? Momentum trim when the rings differ; stability; **propellant-free spin-up** (rings push against each other) | The core physics argument for counter-rotation (K2) | #40 | agent-2 |
+| One ring sheltering both populations; evacuation through the spine; a two-ring society | The safety and "generational habitation" claims | #41 | agent-3 |
+| Sheet v0.3 for B; two-ring construction phasing; general-view figure | Single source of numbers; the build story; the signature image | #42 | agent-4 |
+| Shield for two rings (per ring and pair) | 93 % of the mass | #7 | agent-2 |
+| 51 MW latent load; tree-shaped radiator manifolds | Thermal closure | #8 | agent-2 |
+| Topology-optimised spokes, joint frame and spine (smooth rings, branching spine) | The method innovation and a hands-on run for the author | #38 | agent-1 → agents 2–4 |
 
 ## Key numbers (output of `assembly/concept-calc.py`)
 **K1 sizing.** Population = projected area ÷ 67 m²/person (R08). Shield = mid-surface area × 4.5 t/m² (D20), with the mid-surface offset 1.5 + 0.85 m outside the hull (agent-4 C5). N2 density 0.8011 kg/m³ (pN2 69.7 kPa, 293.15 K; chapters/06 option E). The radius for 0.95 g is 850 m at 1 rpm and 212 m at 2 rpm.

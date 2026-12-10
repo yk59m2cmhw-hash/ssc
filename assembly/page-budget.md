@@ -12,7 +12,7 @@ Status: v1, 2026-12-10. AI-generated planning notes (Claude, agent-1), not entry
   - ≈55–65 references;
   - every winner reports hands-on original work.
 - Official tips: a one-page executive summary; a bibliography that counts in judging; "as quantitative as possible"; explain the choices (`rules/RULES.md`, Resources page).
-- Fixed design: DD1 L5 + lunar materials, DD2 92 kPa / 23 % O2 (`CLAUDE.md`). The concept (A/B/C, `assembly/concept-brief.md`) is not chosen yet; this budget works for all three.
+- Fixed design: DD1 L5 + lunar materials, DD2 92 kPa / 23 % O2, DD3 concept B "Gemini" (`CLAUDE.md`).
 
 ## Budget
 Words = body text the author writes. Figures = minimum count (renders, diagrams, charts, photos of the experiment). Calc boxes = worked calculations of about half a page each. "Notes" = where the agents' research notes stand today.
@@ -22,9 +22,9 @@ Words = body text the author writes. Figures = minimum count (renders, diagrams,
 | B00 | Cover + contents | 2 | 60 | 1 | 0 | Name, one render, author, category; contents with page numbers | agent-1 |
 | B01 | 00 Executive summary + concept at a glance | 2 | 450 | 2 | 0 | 1-page summary listing the stand-out features (official tip); 1 page: render + key-numbers panel | agent-1, after concept pick |
 | B02 | 01 Location & orbit | 3 | 600 | 2 | 2 | Why L5 (DD1) vs ELEO/DRO, fairly stated; Δv table | merged (#19) |
-| B03 | 02 Structure & materials | 3 | 600 | 3 | 2 | Configuration drawing with dimensions; hull at 92 kPa | merged (#29), more in #7 |
-| B04 | 03 Artificial gravity & rotation | 3 | 600 | 2 | 2 | Radius/rpm/g table; comfort limits; jump/Coriolis | merged (#27) |
-| B05 | Original work (in the chapter it supports) | 2 | 450 | 2 | 1 | Own experiment or model: setup photo, data table, what it shows (see concept-brief hooks) | author |
+| B03 | 02 Structure & materials | 3 | 600 | 3 | 2 | Configuration drawing with dimensions (two rings, spine); ring–spine joint (#39); hull at 92 kPa | merged (#29), more in #7 |
+| B04 | 03 Artificial gravity & rotation | 3 | 600 | 2 | 2 | Radius/rpm/g table; comfort limits; counter-rotation and attitude (#40) | merged (#27) |
+| B05 | Original work (in the chapter it supports) | 2 | 450 | 2 | 1 | Own experiment or model for B: the counter-spin test (two wheels spinning opposite ways on a turntable; base rotation with one vs two) and/or the author's own topology-optimisation run (#38); setup photo, data table, what it shows | author |
 | B06 | 04 Radiation & debris | 3 | 600 | 2 | 2 | Dose limit, shield areal density and mass | pending agent-2 #7 |
 | B07 | 05 Energy & thermal | 3 | 600 | 2 | 2 | Power per person, arrays, radiators, the 51 MW latent load (ch07) | pending agent-2 #8 |
 | B08 | 06 Atmosphere | 3 | 550 | 1 | 1 | DD2 and why (fire, hypoxia, N2 cost) | merged (#22, #31) |

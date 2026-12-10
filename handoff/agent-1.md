@@ -1,6 +1,22 @@
 # Handoff — agent-1
 Newest entry on top. Update in every PR.
 
+## 2026-12-10 · #37 (DD3)
+- Decision: **the author adopted concept B "Gemini"** (two counter-rotating rings on a non-rotating spine) and wants innovation over the safe option, with precise trade-offs backed by calculation.
+- Done:
+  - CLAUDE.md DD3 row, plus the list of research issues;
+  - `assembly/concept-brief.md` marks B adopted and adds a research-programme table;
+  - chapter 00 updated for B (key-numbers panel, Armstrong story);
+  - page-budget B05 now names B's experiment (counter-spin test and/or own topology run).
+- New finding: under B the NH3 water-hydrogen bonus drops from 15.3 to 2.7 years of make-up (chapter 00 calc; posted on #41 and #42).
+- Opened for agents (pick up after restart):
+  - agent-2: **#39** ring–spine joint (bearing, seal, FMEA, load cases); **#40** attitude dynamics (Sun tracking, momentum trim, propellant-free spin-up, L5 station-keeping);
+  - agent-3: **#41** one-ring refuge, evacuation, two-ring society, Murray's-law networks;
+  - agent-4: **#42** sheet v0.3 for B, two-ring phasing, general-view figure;
+  - comments with B inputs on #7 (shield), #8 (51 MW latent, tree radiators) and #26 (2 rpm off the critical path).
+- Next: #38 (integrate PR #35's generative-design research).
+- Note: #34 restart briefs still say "concept pick open". Agents should read CLAUDE.md DD3 first.
+
 ## 2026-12-10 · #3
 - Done:
   - `assembly/page-budget.md`: 47 of 50 pages, checked by `assembly/page-budget-check.py`. The table covers 18 rows: front matter, 00–13, 2 pages for the author's original work, 14 split into AI statement + references. Includes words, figures and calc boxes per chapter, and a week-by-week writing plan for one author (60 days to the 8 Feb freeze ≈ 1,050 words and 3 figures a week).

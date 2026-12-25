@@ -183,37 +183,58 @@ def run_tri(sign, name):
     return out
 
 
-def run_dro():
-    jd0, h = 2462502.5, 1800.0
-    M, S = ephemeris(jd0, 10*365.25, h)
+def dro_state(M, h, R, u):
+    """Start on the Earth-Moon line, R km on the Earth side of the Moon, moving retrograde with u km/s in the rotating frame."""
     m = M[0]; vm = (-3*M[0] + 4*M[1] - M[2])/h
     F = moon_frame(m, vm)
-    om = np.linalg.norm(np.cross(m, vm))/(m @ m)
-    cand = [(R, u) for R in (60e3, 65e3, 70e3, 75e3) for u in np.linspace(-0.62, -0.40, 23)]
-    # start on the Earth-Moon line beyond the Earth side of the Moon, moving retrograde in the rotating frame
-    r = np.array([m + F.T @ np.array([-R, 0, 0]) for R, _ in cand])
-    v = np.array([vm*(np.linalg.norm(m) - R)/np.linalg.norm(m) + F.T @ np.array([0, -u, 0]) for R, u in cand])
-    ok = lambda r, m, v: (np.linalg.norm(r - m, axis=1) < 1.4e5) & (np.linalg.norm(r - m, axis=1) > 3e3)
-    life, o, idx = fly(r, v, M, S, h, 2, ok)
-    best = idx[0] if len(idx) else int(np.argmax(life))
-    dist = []
-    sh = []
-    for t, ii, x in o:
-        w = np.where(ii == best)[0]
-        if len(w) == 0:
-            break
-        i = int(round(t/(h/2)))
-        dist.append(np.linalg.norm(x[w[0]] - M[i])); sh.append(shadow(x[w[0]], M[i], S[i]))
-    dist, sh = np.array(dist), np.array(sh)
-    ev = np.flatnonzero(np.diff((sh > 0.01).astype(int)) == 1)
-    yrs = len(sh)*2*h/DAY/365.25
+    a = np.linalg.norm(m)
+    return m + F.T @ np.array([-R, 0, 0]), vm*(a - R)/a + F.T @ np.array([0, u, 0])
+
+
+def one_dro(R):
+    """20 years of free flight for one size of DRO and 31 start speeds around the periodic one."""
+    jd0, h, yrs, yr = 2462502.5, 3600.0, 20.0, 6.0
+    from delivery import dro, VU
+    u0 = dro(R)[1]*VU
+    us = u0 + np.linspace(-0.06, 0.06, 31)
+    alive = lambda r, m, v: (np.linalg.norm(r - m, axis=1) < 1.4e5) & (np.linalg.norm(r - m, axis=1) > 3e3)
+    M, S = ephemeris(jd0, yrs*365.25, h)
+    rv = [dro_state(M, h, R, u) for u in us]
+    life, o, idx = fly(np.array([q[0] for q in rv]), np.array([q[1] for q in rv]), M, S, h, 24, alive)
+    out = dict(R=R, u0=u0, n=len(us), survive20=int(len(idx)), u_ok=us[idx].tolist())
+    if len(idx) == 0:
+        out['longest_yr'] = float(life.max()/365.25)
+        return out
+    k = int(idx[np.argmin(abs(idx - np.median(idx)))])            # middle of the surviving speeds
+    d = np.array([np.linalg.norm(x[np.where(ii == k)[0][0]] - M[int(round(t/(h/2)))]) for t, ii, x in o])
+    # fine flight of the chosen one: eclipses, step check, growth of a 1 cm/s error
+    h2 = 1800.0
+    M2, S2 = ephemeris(jd0, yr*365.25, h2)
+    r0, v0 = dro_state(M, h, R, us[k])
+    v4 = v0 + 1e-5*np.vstack([np.zeros(3), np.eye(3)])
+    _, f, _ = fly(np.repeat(r0[None], 4, 0), v4, M2, S2, h2, 1, alive)
+    sh = np.array([shadow(x[0], M2[int(round(t/(h2/2)))], S2[int(round(t/(h2/2)))]) for t, _, x in f])
     runs, cur = [0], 0
     for q in sh > 0.01:
         cur = cur + 1 if q else 0
         runs.append(cur)
-    out = dict(name='DRO', survive=int(len(idx)), n=len(cand), start=cand[best], life_yr=float(life[best]/365.25), min_km=float(dist.min()), max_km=float(dist.max()),
-               ecl_hours_per_year=float(sh.sum()*2*h/3600/yrs), ecl_events_per_year=len(ev)/yrs, ecl_longest_h=max(runs)*2*h/3600)
-    print(out)
+    x1 = f[int(365.25*DAY/h2)][2]
+    j = int(5.9*365.25)
+    t, ii, x = o[j]
+    chk = np.linalg.norm(x[np.where(ii == k)[0][0]] - f[int(round(t/h2))][2][0])
+    out.update(u=float(us[k]), min_km=float(d.min()), max_km=float(d.max()), step_check_km=float(chk),
+               ecl_hours_per_year=float(sh.sum()*h2/3600/yr), ecl_events_per_year=float((np.diff((sh > 0.01).astype(int)) == 1).sum()/yr),
+               ecl_longest_h=max(runs)*h2/3600, err_1cms_1yr_km=float(np.linalg.norm(x1[1:] - x1[0], axis=1).max()))
+    return out
+
+
+def run_dro():
+    from multiprocessing import Pool
+    with Pool(4) as p:
+        out = p.map(one_dro, [30e3, 45e3, 60e3, 70e3], chunksize=1)
+    for q in out:
+        print({k: (round(v, 3) if isinstance(v, float) else v) for k, v in q.items() if k != 'u_ok'},
+              [round(min(q['u_ok']), 3), round(max(q['u_ok']), 3)] if q['u_ok'] else '')
     return out
 
 
